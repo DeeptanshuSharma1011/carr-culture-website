@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services - Carr Culture</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-black text-white">
+
+<!-- Navbar -->
+<nav class="flex justify-between items-center px-6 py-4 border-b border-gray-800 fixed w-full top-0 bg-black z-50">
+
+  <div class="flex items-center gap-3">
+    <img src="assets/images/logo.png" class="h-10 w-10">
+    <h1 class="text-xl font-bold text-red-500 navbar-font">Carr Culture</h1>
+  </div>
+
+  <ul class="hidden md:flex gap-8 text-sm font-medium navbar-font">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="services.html" class="nav-link text-red-500">Services</a></li>
+    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+    <li><a href="about.html" class="nav-link">About</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+
+  <!-- Hamburger -->
+  <button id="menu-btn" class="md:hidden flex flex-col gap-1">
+    <span class="block w-6 h-0.5 bg-white transition-all duration-300"></span>
+    <span class="block w-6 h-0.5 bg-white transition-all duration-300"></span>
+    <span class="block w-6 h-0.5 bg-white transition-all duration-300"></span>
+  </button>
+
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="fixed top-0 left-0 w-full h-0 overflow-hidden bg-black flex flex-col items-center justify-center space-y-6 transition-all duration-500 z-40">
+  <a href="index.html" class="text-lg nav-link">Home</a>
+  <a href="services.html" class="text-lg nav-link">Services</a>
+  <a href="gallery.html" class="text-lg nav-link">Gallery</a>
+  <a href="about.html" class="text-lg nav-link">About</a>
+  <a href="contact.html" class="text-lg nav-link">Contact</a>
+
+  <a href="tel:9958273092" class="bg-red-500 px-6 py-3 rounded-lg text-white">
+    Call Now
+  </a>
+</div>
+
+<div class="h-20"></div>
+
+<!-- Services Section -->
+<section class="py-20 px-5 text-center">
+
+  <h2 class="text-3xl md:text-4xl font-bold mb-12 text-red-500 navbar-font tracking-wider glow-text" data-aos="fade-up">
+    Our Services
+  </h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+    <!-- PPF -->
+    <div class="glass-card p-6 text-center" data-aos="zoom-in">
+      <div class="text-4xl mb-4">🛡️</div>
+      <h3 class="text-xl font-bold mb-2 navbar-font">PPF Coating</h3>
+      <p class="text-gray-400 text-sm">
+        Advanced paint protection film that shields your car from scratches, chips, and environmental damage.
+      </p>
+    </div>
+
+    <!-- Ceramic -->
+    <div class="glass-card p-6 text-center" data-aos="zoom-in" data-aos-delay="100">
+      <div class="text-4xl mb-4">✨</div>
+      <h3 class="text-xl font-bold mb-2 navbar-font">Ceramic Coating</h3>
+      <p class="text-gray-400 text-sm">
+        Long-lasting shine with hydrophobic protection that keeps your car cleaner for longer.
+      </p>
+    </div>
+
+    <!-- Graphene -->
+    <div class="glass-card p-6 text-center" data-aos="zoom-in" data-aos-delay="200">
+      <div class="text-4xl mb-4">⚡</div>
+      <h3 class="text-xl font-bold mb-2 navbar-font">Graphene Coating</h3>
+      <p class="text-gray-400 text-sm">
+        Next-gen coating technology offering superior durability and heat resistance.
+      </p>
+    </div>
+
+    <!-- Interior -->
+    <div class="glass-card p-6 text-center" data-aos="zoom-in">
+      <div class="text-4xl mb-4">🧽</div>
+      <h3 class="text-xl font-bold mb-2 navbar-font">Interior Restoration</h3>
+      <p class="text-gray-400 text-sm">
+        Deep cleaning and restoration to bring back the freshness of your car interior.
+      </p>
+    </div>
+
+    <!-- Wrap -->
+    <div class="glass-card p-6 text-center" data-aos="zoom-in" data-aos-delay="100">
+      <div class="text-4xl mb-4">🎨</div>
+      <h3 class="text-xl font-bold mb-2 navbar-font">Car Wrap</h3>
+      <p class="text-gray-400 text-sm">
+        Customize your vehicle with premium wraps and vinyl designs for a unique look.
+      </p>
+    </div>
+
+    <!-- Foam Wash -->
+    <div class="glass-card p-6 text-center" data-aos="zoom-in" data-aos-delay="200">
+      <div class="text-4xl mb-4">🚿</div>
+      <h3 class="text-xl font-bold mb-2 navbar-font">Foam Wash</h3>
+      <p class="text-gray-400 text-sm">
+        Gentle yet effective foam wash that removes dirt while protecting your paint.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="py-16 text-center bg-red-500 text-white">
+
+  <h2 class="text-3xl md:text-4xl font-bold mb-4 navbar-font">
+    Book Your Service Today
+  </h2>
+
+  <p class="mb-6">
+    Experience premium car detailing with expert care.
+  </p>
+
+  <a href="tel:9958273092" class="bg-black px-6 py-3 rounded-lg font-semibold hover:bg-gray-900 transition">
+    Call Now
+  </a>
+
+</section>
+
+<!-- Footer -->
+<footer class="bg-black border-t border-gray-800 text-center p-5 text-gray-500">
+  © 2026 Carr Culture
+</footer>
+
+<!-- Floating Button -->
+<a href="https://wa.me/919958273092" 
+   class="fixed bottom-5 right-5 bg-red-500 p-4 rounded-full hover:scale-110 transition z-50">
+  💬
+</a>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="assets/js/script.js" defer></script>
+
+</body>
+</html>
